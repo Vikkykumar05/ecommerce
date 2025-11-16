@@ -1,0 +1,57 @@
+.todo-input {
+  display:flex;
+  gap:8px;
+  margin-bottom:16px;
+}
+
+.todo-input input {
+  flex:1;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #e5e7eb;
+  font-size:14px;
+}
+
+.todo-input button {
+  padding:10px 14px;
+  border-radius:8px;
+  border:none;
+  background:#2563eb;
+  color:#fff;
+  cursor:pointer;
+}
+
+.todo-list { display:flex; flex-direction:column; gap:10px; margin-top:8px; }
+
+.todo-item {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 12px;
+  border-radius:8px;
+  background:#f8fafc;
+  border:1px solid #e6eef9;
+}
+
+.todo-left { display:flex; align-items:center; gap:12px; flex:1; }
+.todo-text { cursor:pointer; user-select:none; }
+.todo-text.completed { text-decoration:line-through; opacity:0.6; }
+
+.todo-actions { display:flex; gap:8px; margin-left:12px; }
+.action-btn { background:transparent; border:1px solid #e5e7eb; padding:6px 8px; border-radius:6px; cursor:pointer; }
+.action-btn.danger { border-color:#fca5a5; color:#b91c1c; }
+.small-input {
+  padding:6px 8px;
+  border-radius:6px;
+  border:1px solid #e5e7eb;
+  font-size:14px;
+}
+.controls {
+  margin-top:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.controls .left { color:var(--muted); }
+.controls .right { display:flex; gap:8px; align-items:center; }
